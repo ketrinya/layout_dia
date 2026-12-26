@@ -1,9 +1,0 @@
-@use '../utils/vars';
-@use '../utils/mixins';
-
-.container {
-  @include mixins.content-padding-inline;
-
-  max-width: vars.$large-screens-min-width;
-  margin-inline: auto;
-}
